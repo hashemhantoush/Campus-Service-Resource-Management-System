@@ -48,6 +48,9 @@ These request types inherit from the abstract `ServiceRequest` class and are man
 ## User Interface
 
 The application includes a graphical dashboard that allows users to interact with the request management system, view requests, search for specific records, and manage request statuses.
+### Dashboard
+
+![CSRMS Dashboard](CSRMS-Dashboard.png)
 
 ## Academic Project
 
